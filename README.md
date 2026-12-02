@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/thejashree15/leetcode_solution/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/thejashree15/leetcode_solution/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/thejashree15/leetcode_solution/tree/master/0146-lru-cache) |
+| [0217-contains-duplicate](https://github.com/thejashree15/leetcode_solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/thejashree15/leetcode_solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/thejashree15/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/thejashree15/leetcode_solution/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/thejashree15/leetcode_solution/tree/master/0051-n-queens) |
 | [0136-single-number](https://github.com/thejashree15/leetcode_solution/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/thejashree15/leetcode_solution/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/thejashree15/leetcode_solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/thejashree15/leetcode_solution/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/thejashree15/leetcode_solution/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/thejashree15/leetcode_solution/tree/master/0287-find-the-duplicate-number) |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/thejashree15/leetcode_solution/tree/master/0148-sort-list) |
+| [0217-contains-duplicate](https://github.com/thejashree15/leetcode_solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/thejashree15/leetcode_solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/thejashree15/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/thejashree15/leetcode_solution/tree/master/0414-third-maximum-number) |
