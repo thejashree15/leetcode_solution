@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/thejashree15/leetcode_solution/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/thejashree15/leetcode_solution/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/thejashree15/leetcode_solution/tree/master/0146-lru-cache) |
+| [0169-majority-element](https://github.com/thejashree15/leetcode_solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/thejashree15/leetcode_solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/thejashree15/leetcode_solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/thejashree15/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/thejashree15/leetcode_solution/tree/master/0051-n-queens) |
 | [0088-merge-sorted-array](https://github.com/thejashree15/leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/thejashree15/leetcode_solution/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/thejashree15/leetcode_solution/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/thejashree15/leetcode_solution/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/thejashree15/leetcode_solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/thejashree15/leetcode_solution/tree/master/0268-missing-number) |
@@ -98,12 +100,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/thejashree15/leetcode_solution/tree/master/0004-median-of-two-sorted-arrays) |
 | [0148-sort-list](https://github.com/thejashree15/leetcode_solution/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/thejashree15/leetcode_solution/tree/master/0169-majority-element) |
 | [0372-super-pow](https://github.com/thejashree15/leetcode_solution/tree/master/0372-super-pow) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/thejashree15/leetcode_solution/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/thejashree15/leetcode_solution/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/thejashree15/leetcode_solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/thejashree15/leetcode_solution/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/thejashree15/leetcode_solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/thejashree15/leetcode_solution/tree/master/0349-intersection-of-two-arrays) |
@@ -288,5 +292,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/thejashree15/leetcode_solution/tree/master/0169-majority-element) |
 | [2404-most-frequent-even-element](https://github.com/thejashree15/leetcode_solution/tree/master/2404-most-frequent-even-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/thejashree15/leetcode_solution/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
