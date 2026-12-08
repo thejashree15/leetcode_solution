@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/thejashree15/leetcode_solution/tree/master/0002-add-two-numbers) |
+| [0043-multiply-strings](https://github.com/thejashree15/leetcode_solution/tree/master/0043-multiply-strings) |
 | [0189-rotate-array](https://github.com/thejashree15/leetcode_solution/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/thejashree15/leetcode_solution/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/thejashree15/leetcode_solution/tree/master/0268-missing-number) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/thejashree15/leetcode_solution/tree/master/0043-multiply-strings) |
 | [0344-reverse-string](https://github.com/thejashree15/leetcode_solution/tree/master/0344-reverse-string) |
 | [3019-number-of-changing-keys](https://github.com/thejashree15/leetcode_solution/tree/master/3019-number-of-changing-keys) |
 ## Prefix Sum
@@ -280,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/thejashree15/leetcode_solution/tree/master/0043-multiply-strings) |
 | [2974-minimum-number-game](https://github.com/thejashree15/leetcode_solution/tree/master/2974-minimum-number-game) |
 ## Euler's Totient Function
 |  |
